@@ -3,9 +3,9 @@
 # Harold Villegas (`hvilleg-dev`)
 ### **Fullstack Engineer · AI Agent Architect · Intelligent Automation Specialist**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harold-villegas/)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hvilleg-dev)
-[![Email](https://img.shields.io/badge/Contact-Direct-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@haroldvillegas.dev)
+[![Email](https://img.shields.io/badge/Contact-Direct-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hvilleg@gmail.com)
 
 <p align="center">
   <em>Architecting production-ready fullstack systems, autonomous AI agent pipelines, and high-efficiency workflow automations.</em>
@@ -75,6 +75,19 @@ I am actively open to:
 # Get in touch or explore collaboration
 curl -s https://api.github.com/users/hvilleg-dev | jq '.bio'
 ```
+
+---
+
+## 📞 Let's Connect
+
+**Ready to collaborate, invest, or just chat about architecture & AI?**
+
+- 💼 **Email:** [hvilleg@gmail.com](mailto:hvilleg@gmail.com)
+- 🔗 **LinkedIn:** [harold-villegas](https://www.linkedin.com/in/harold-villegas/)
+- 🐙 **GitHub:** [@hvilleg-dev](https://github.com/hvilleg-dev)
+- 💰 **Support:** [GitHub Sponsors](https://github.com/sponsors/hvilleg-dev)
+
+---
 
 <div align="center">
   <sub>Designed with precision · 2026 Engineering Portfolio of Harold Villegas</sub>
