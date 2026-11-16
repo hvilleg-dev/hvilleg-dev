@@ -75,7 +75,11 @@ I am actively open to:
 # Get in touch or explore collaboration
 curl -s https://api.github.com/users/hvilleg-dev | jq '.bio'
 ```
+ ## 💰 Support This Work
 
+  If these projects are valuable to you, consider sponsoring:
+
+  [![](https://img.shields.io/badge/Sponsor-@hvilleg--dev-ea4aaa?style=for-the-badge&logo=github)](https://github.com/sponsors/hvilleg-dev)
 ---
 
 ## 📞 Let's Connect
