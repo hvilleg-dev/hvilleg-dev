@@ -1,98 +1,73 @@
-<div align="center">
+<!-- Perfil de hvilleg-dev. Las animaciones son SVG propios en /assets; la serpiente la genera cada día .github/workflows/serpiente.yml en la rama "output". -->
 
-# Harold Villegas (`hvilleg-dev`)
-### **Fullstack Engineer · AI Agent Architect · Intelligent Automation Specialist**
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harold-villegas/)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hvilleg-dev)
-[![Email](https://img.shields.io/badge/Contact-Direct-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hvilleg@gmail.com)
+<a href="https://github.com/hvilleg-dev">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+    <img alt="Harold Villegas · ingeniero fullstack y arquitecto de agentes de IA" src="./assets/header-light.svg" width="100%">
+  </picture>
+</a>
 
 <p align="center">
-  <em>Architecting production-ready fullstack systems, autonomous AI agent pipelines, and high-efficiency workflow automations.</em>
+  <a href="https://www.linkedin.com/in/harold-villegas/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:hvilleg@gmail.com"><img alt="Correo" src="https://img.shields.io/badge/Correo-0F8F80?style=flat-square&logo=gmail&logoColor=white"></a>
+  <a href="https://github.com/sponsors/hvilleg-dev"><img alt="Patrocinar" src="https://img.shields.io/badge/Patrocinar-E0532F?style=flat-square&logo=githubsponsors&logoColor=white"></a>
 </p>
 
----
+**ES** · Diseño y construyo sistemas completos: aplicaciones web, agentes de IA y automatizaciones que quitan trabajo manual. Me enfoco en el Model Context Protocol (MCP), en APIs fiables y en herramientas que otros desarrolladores puedan usar el mismo día.
 
-</div>
+**EN** · I design and build end-to-end systems: web apps, AI agents and automations that remove manual work. I focus on the Model Context Protocol (MCP), reliable APIs and tools other developers can use on day one.
 
-## 📌 Executive Summary & Positioning
+## Lo que construyo · What I build
 
-I design and build end-to-end digital systems that combine robust fullstack web engineering with cognitive AI workflows. My focus is delivering production-grade software that replaces manual bottlenecks with reliable, automated agents and scalable APIs.
+| | |
+| :-- | :-- |
+| **Agentes y MCP** | Servidores y gateways MCP, agentes con límites claros y registro de cada acción. |
+| **Fullstack** | React y Next.js al frente; Node.js, Python (FastAPI) y PostgreSQL detrás. |
+| **Automatización** | Flujos por eventos, CI/CD con GitHub Actions y despliegues en Docker. |
 
-- 🚀 **Core Specialization:** Fullstack Web Architectures, Autonomous AI Agents, Multi-Agent Systems, and System-Level Automations.
-- 🏢 **Value to Investors & Partners:** High execution velocity, modular clean code, battle-tested security guardrails, and rapid MVP-to-production deployment.
-- 🛠️ **2026 Engineering Standards:** Native Model Context Protocol (MCP) tooling, strict CI/CD pipelines, containerized deployments, and zero-trust security postures.
+## Proyectos destacados · Featured projects
 
----
+<table>
+<tr>
+<td width="50%"><a href="https://github.com/hvilleg-dev/GrowAgentAI"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-growagentai-dark.svg"><img alt="GrowAgentAI: coaching con IA guiado por el método GROW" src="./assets/card-growagentai-light.svg" width="100%"></picture></a></td>
+<td width="50%"><a href="https://github.com/hvilleg-dev/OANDA-MCP"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-oanda-mcp-dark.svg"><img alt="OANDA-MCP: servidor MCP y API REST para OANDA v20" src="./assets/card-oanda-mcp-light.svg" width="100%"></picture></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/hvilleg-dev/mcp-gateway-lite-dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-mcp-gateway-lite-dev-dark.svg"><img alt="mcp-gateway-lite-dev: enruta llamadas MCP con permisos y auditoría" src="./assets/card-mcp-gateway-lite-dev-light.svg" width="100%"></picture></a></td>
+<td width="50%"><a href="https://github.com/hvilleg-dev/event-driven-orchestrator"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-event-driven-orchestrator-dark.svg"><img alt="event-driven-orchestrator: microservicios con sagas y trazas distribuidas" src="./assets/card-event-driven-orchestrator-light.svg" width="100%"></picture></a></td>
+</tr>
+</table>
 
-## 🌟 Flagship Projects & Proof-of-Work
+## Herramientas para desarrolladores · Developer tools
 
-### 🤖 [GrowAgentAI](https://github.com/hvilleg-dev/GrowAgentAI) — Autonomous Growth & Coaching Architecture
-> **The Enterprise-Grade Framework for Structured AI Coaching & Automated Accountability**
+| Herramienta | Para qué sirve |
+| :-- | :-- |
+| [ai-commit-craft](https://github.com/hvilleg-dev/ai-commit-craft) | Lee tus cambios en git y propone mensajes de commit con formato Conventional Commits. |
+| [env-vault-sync](https://github.com/hvilleg-dev/env-vault-sync) | Comparte variables de entorno cifradas (AES-256-GCM) entre el equipo, sin dependencias. |
+| [gh-portfolio-metrics](https://github.com/hvilleg-dev/gh-portfolio-metrics) | CLI y GitHub Action que genera un informe de métricas de tus repositorios públicos. |
+| [devtools-launcher](https://github.com/hvilleg-dev/devtools-launcher) | Lanza tus herramientas locales desde un solo comando, con recarga en caliente. |
 
-*   **Problem Solved:** Traditional coaching lacks continuous accountability and structured progress tracking; generic LLMs suffer from hallucinations and inconsistent coaching methodologies.
-*   **Engineering Solution:** A comprehensive multi-tiered AI agent system with strict behavioral guardrails, GDPR-compliant data boundaries, automated milestone evaluation, and integrated feedback loops.
-*   **Tech Stack:** TypeScript · Python · React · Prisma ORM · REST API · Docker · GitHub Actions CI/CD.
-*   **Key Highlights:** 20+ documented endpoints, comprehensive compliance framework, automated security scanning, and modular micro-service architecture.
-*   👉 **[Explore Repository](https://github.com/hvilleg-dev/GrowAgentAI)** · **[Architecture Breakdown](https://github.com/hvilleg-dev/GrowAgentAI/blob/main/ARCHITECTURE.md)**
+## Con qué trabajo · Tech I use
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/tech-dark.svg">
+  <img alt="TypeScript, Python, React, Next.js, Node.js, FastAPI, PostgreSQL, Prisma, Redis, Docker, GitHub Actions, MCP" src="./assets/tech-light.svg" width="100%">
+</picture>
 
-## ⚙️ Systems & Technology Stack
+## Mi actividad · My activity
 
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hvilleg-dev/hvilleg-dev/output/github-snake-dark.svg">
+  <img alt="Serpiente animada comiéndose mi gráfico de contribuciones" src="https://raw.githubusercontent.com/hvilleg-dev/hvilleg-dev/output/github-snake.svg" width="100%">
+</picture>
 
-| Domain | Core Technologies & Frameworks |
-| :--- | :--- |
-| **Frontend & UI** | React, Next.js, TypeScript, Tailwind CSS, State Management, Responsive Design |
-| **Backend & APIs** | Node.js, Express, Python (FastAPI, Flask), RESTful APIs, Webhooks, gRPC |
-| **AI & Automation** | Autonomous Agents, LLM Orchestration, Model Context Protocol (MCP), Prompt Engineering |
-| **Database & Cache** | PostgreSQL, Prisma ORM, MongoDB, Redis, Vector Databases |
-| **DevOps & Cloud** | Docker, GitHub Actions, CI/CD Pipelines, Linux/Bash, Cloud Deployment (AWS, GCP, Railway) |
-| **Quality & Security** | Automated Testing (Jest, PyTest), Security Linting, CodeQL, Semantic Versioning |
+## Hablemos · Let's talk
 
-</div>
+Me interesa colaborar en productos de IA, servidores MCP y automatización, ya sea como socio técnico, por contrato o en código abierto. Escríbeme por [LinkedIn](https://www.linkedin.com/in/harold-villegas/) o al [correo](mailto:hvilleg@gmail.com).
 
----
+*Open to AI products, MCP servers and automation work: as a technical partner, on contract or in open source.*
 
-## 📈 Engineering Discipline & GitHub Metrics
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=hvilleg-dev&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="Harold Villegas GitHub Stats" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hvilleg-dev&layout=compact&theme=radical&hide_border=true" alt="Top Languages" height="150"/>
-</div>
-
----
-
-## 🤝 Open for Strategic Collaboration
-
-I am actively open to:
-- 💡 **Co-Founding & Technical Leadership:** Partnering with visionary founders building AI-first SaaS and automation products.
-- 💼 **Contract Engineering & Architecture Consulting:** Designing resilient fullstack infrastructures and autonomous agent workflows.
-- 🌐 **Open Source Contributions:** Building developer tools, MCP servers, and automation libraries for the 2026 dev ecosystem.
-
-```bash
-# Get in touch or explore collaboration
-curl -s https://api.github.com/users/hvilleg-dev | jq '.bio'
-```
- ## 💰 Support This Work
-
-  If these projects are valuable to you, consider sponsoring:
-
-  [![](https://img.shields.io/badge/Sponsor-@hvilleg--dev-ea4aaa?style=for-the-badge&logo=github)](https://github.com/sponsors/hvilleg-dev)
----
-
-## 📞 Let's Connect
-
-**Ready to collaborate, invest, or just chat about architecture & AI?**
-
-- 💼 **Email:** [hvilleg@gmail.com](mailto:hvilleg@gmail.com)
-- 🔗 **LinkedIn:** [harold-villegas](https://www.linkedin.com/in/harold-villegas/)
-- 🐙 **GitHub:** [@hvilleg-dev](https://github.com/hvilleg-dev)
-- 💰 **Support:** [GitHub Sponsors](https://github.com/sponsors/hvilleg-dev)
-
----
-
-<div align="center">
-  <sub>Designed with precision · 2026 Engineering Portfolio of Harold Villegas</sub>
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/wave-dark.svg">
+  <img alt="" src="./assets/wave-light.svg" width="100%">
+</picture>
