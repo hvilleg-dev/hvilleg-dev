@@ -29,12 +29,16 @@
 
 <table>
 <tr>
-<td width="50%"><a href="https://github.com/hvilleg-dev/GrowAgentAI"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-growagentai-dark.svg"><img alt="GrowAgentAI: coaching con IA guiado por el método GROW" src="./assets/card-growagentai-light.svg" width="100%"></picture></a></td>
-<td width="50%"><a href="https://github.com/hvilleg-dev/OANDA-MCP"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-oanda-mcp-dark.svg"><img alt="OANDA-MCP: servidor MCP y API REST para OANDA v20" src="./assets/card-oanda-mcp-light.svg" width="100%"></picture></a></td>
+<td width="50%"><a href="https://github.com/hvilleg-dev/My-Agent-Undo"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-my-agent-undo-dark.svg"><img alt="My-Agent-Undo: deshaz turno por turno lo que un agente de IA cambió en tu código" src="./assets/card-my-agent-undo-light.svg" width="100%"></picture></a></td>
+<td width="50%"><a href="https://github.com/hvilleg-dev/My-Secret-Guardian"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-my-secret-guardian-dark.svg"><img alt="My-Secret-Guardian: evita que los agentes de IA lean tus secretos" src="./assets/card-my-secret-guardian-light.svg" width="100%"></picture></a></td>
 </tr>
 <tr>
+<td width="50%"><a href="https://github.com/hvilleg-dev/Humanizador-IA"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-humanizador-ia-dark.svg"><img alt="Humanizador IA: quita los tics de IA de tus textos en español y portugués" src="./assets/card-humanizador-ia-light.svg" width="100%"></picture></a></td>
+<td width="50%"><a href="https://github.com/hvilleg-dev/GrowAgentAI"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-growagentai-dark.svg"><img alt="GrowAgentAI: coaching con IA guiado por el método GROW" src="./assets/card-growagentai-light.svg" width="100%"></picture></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/hvilleg-dev/OANDA-MCP"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-oanda-mcp-dark.svg"><img alt="OANDA-MCP: servidor MCP y API REST para OANDA v20" src="./assets/card-oanda-mcp-light.svg" width="100%"></picture></a></td>
 <td width="50%"><a href="https://github.com/hvilleg-dev/mcp-gateway-lite-dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-mcp-gateway-lite-dev-dark.svg"><img alt="mcp-gateway-lite-dev: enruta llamadas MCP con permisos y auditoría" src="./assets/card-mcp-gateway-lite-dev-light.svg" width="100%"></picture></a></td>
-<td width="50%"><a href="https://github.com/hvilleg-dev/event-driven-orchestrator"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-event-driven-orchestrator-dark.svg"><img alt="event-driven-orchestrator: microservicios con sagas y trazas distribuidas" src="./assets/card-event-driven-orchestrator-light.svg" width="100%"></picture></a></td>
 </tr>
 </table>
 
@@ -45,7 +49,8 @@
 | [ai-commit-craft](https://github.com/hvilleg-dev/ai-commit-craft) | Lee tus cambios en git y propone mensajes de commit con formato Conventional Commits. |
 | [env-vault-sync](https://github.com/hvilleg-dev/env-vault-sync) | Comparte variables de entorno cifradas (AES-256-GCM) entre el equipo, sin dependencias. |
 | [gh-portfolio-metrics](https://github.com/hvilleg-dev/gh-portfolio-metrics) | CLI y GitHub Action que genera un informe de métricas de tus repositorios públicos. |
-| [devtools-launcher](https://github.com/hvilleg-dev/devtools-launcher) | Lanza tus herramientas locales desde un solo comando, con recarga en caliente. |
+| [devtools-launcher](https://github.com/hvilleg-dev/devtools-launcher) | Inicia todas las herramientas de tu proyecto desde una terminal, con salida etiquetada y reinicio al guardar. |
+| [event-driven-orchestrator](https://github.com/hvilleg-dev/event-driven-orchestrator) | Sagas para Node.js: ejecuta pasos en orden y deshace los anteriores si uno falla. |
 
 ## Con qué trabajo · Tech I use
 

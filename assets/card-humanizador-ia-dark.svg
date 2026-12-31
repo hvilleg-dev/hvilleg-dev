@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 160" width="400" height="160" role="img" aria-label="Humanizador-IA: Quita los tics de IA de tus textos en español y portugués.">
+<style>text{font-family:'Segoe UI',Inter,Helvetica,Arial,sans-serif}.t{font-size:19px;font-weight:700;fill:#2dd4bf}.d{font-size:14px;fill:#e6edf3}.m{font-size:13px;fill:#9aa7b4}</style>
+<defs><linearGradient id="s" x1="0" x2="1"><stop offset="0" stop-color="#2dd4bf" stop-opacity="0"/><stop offset=".5" stop-color="#2dd4bf" stop-opacity=".18"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/></linearGradient>
+<clipPath id="cc"><rect x="1" y="1" width="398" height="158" rx="12"/></clipPath></defs>
+<rect x="1" y="1" width="398" height="158" rx="12" fill="#0d1117" stroke="#2b3a47" stroke-width="1.5"/>
+<g clip-path="url(#cc)"><rect y="0" width="140" height="160" fill="url(#s)" transform="skewX(-20)"><animate attributeName="x" values="-200;560" dur="3.5s" begin="1.8s" repeatCount="indefinite"/></rect></g>
+<rect x="1" y="1" width="398" height="158" rx="12" fill="none" stroke="#2dd4bf" stroke-width="2" stroke-dasharray="120 1000" pathLength="1120"><animate attributeName="stroke-dashoffset" values="0;-1120" dur="6s" begin="2.4s" repeatCount="indefinite"/></rect>
+<path d="M24 30h14v14H24z" fill="none" stroke="#ff7a59" stroke-width="2.5"/><path d="M28 37h6" stroke="#ff7a59" stroke-width="2.5"/>
+<text x="48" y="43" class="t">Humanizador-IA</text>
+<text x="24" y="86" class="d">Quita los tics de IA de tus textos</text><text x="24" y="108" class="d">en español y portugués.</text>
+<circle cx="30" cy="136" r="6" fill="#3572A5"><animate attributeName="r" values="6;8;6" dur="1.8s" repeatCount="indefinite"/></circle><text x="44" y="141" class="m">Python · Claude Code</text>
+</svg>
