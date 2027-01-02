@@ -13,9 +13,11 @@
   <a href="https://github.com/sponsors/hvilleg-dev"><img alt="Patrocinar" src="https://img.shields.io/badge/Patrocinar-E0532F?style=flat-square&logo=githubsponsors&logoColor=white"></a>
 </p>
 
-**ES** · Diseño y construyo sistemas completos: aplicaciones web, agentes de IA y automatizaciones que quitan trabajo manual. Me enfoco en el Model Context Protocol (MCP), en APIs fiables y en herramientas que otros desarrolladores puedan usar el mismo día.
+**ES** · Construyo agentes de IA, servidores MCP y automatizaciones para empresas, startups y equipos que quieren quitar trabajo manual sin perder el control. Diseño el sistema completo, de la aplicación web a la API, con límites claros y un registro de cada acción.
 
-**EN** · I design and build end-to-end systems: web apps, AI agents and automations that remove manual work. I focus on the Model Context Protocol (MCP), reliable APIs and tools other developers can use on day one.
+**EN** · I build AI agents, MCP servers and automations for companies, startups and teams that want to remove manual work without losing control. I design the whole system, from the web app to the API, with clear limits and a log of every action.
+
+**¿Hablamos? · Let's talk:** escríbeme por LinkedIn o por correo, con los botones de arriba · reach me on LinkedIn or by email, with the buttons above.
 
 ## Lo que construyo · What I build
 
@@ -23,7 +25,7 @@
 | :-- | :-- |
 | **Agentes y MCP** | Servidores y gateways MCP, agentes con límites claros y registro de cada acción. |
 | **Fullstack** | React y Next.js al frente; Node.js, Python (FastAPI) y PostgreSQL detrás. |
-| **Automatización** | Flujos por eventos, CI/CD con GitHub Actions y despliegues en Docker. |
+| **Automatización** | Flujos con n8n y por eventos, CI/CD con GitHub Actions y despliegues en Docker. |
 
 ## Proyectos destacados · Featured projects
 
@@ -38,7 +40,7 @@
 </tr>
 <tr>
 <td width="50%"><a href="https://github.com/hvilleg-dev/OANDA-MCP"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-oanda-mcp-dark.svg"><img alt="OANDA-MCP: servidor MCP y API REST para OANDA v20" src="./assets/card-oanda-mcp-light.svg" width="100%"></picture></a></td>
-<td width="50%"><a href="https://github.com/hvilleg-dev/mcp-gateway-lite-dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-mcp-gateway-lite-dev-dark.svg"><img alt="mcp-gateway-lite-dev: enruta llamadas MCP con permisos y auditoría" src="./assets/card-mcp-gateway-lite-dev-light.svg" width="100%"></picture></a></td>
+<td width="50%"><a href="https://github.com/hvilleg-dev/mcp-gateway-lite-dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-mcp-gateway-lite-dev-dark.svg"><img alt="mcp-gateway-lite-dev: haz que cualquier servidor MCP sea de solo lectura, con auditoría" src="./assets/card-mcp-gateway-lite-dev-light.svg" width="100%"></picture></a></td>
 </tr>
 </table>
 
